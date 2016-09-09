@@ -19,8 +19,9 @@ Here are example of maps produced from the plugin.
 
 The tool requires postgresql database to be installed with a postgis extension. Then user should load the network and catchment area data into the database. lt can now be used through Qgis as a plugin. You can download this plugin from the Qgis plugin repository.
 The plugin can be found in the Database menu, after installation.
-
 Starting it will give you the following interface.
+
+
 ![](http://todi-apps.herokuapp.com/data/isochrones_plugin2.png)
 
 
@@ -50,12 +51,12 @@ You can watch the demo video here
 
 ## Datasets metadata:
 
-Network
-Feature Type: Line
+1. Network
+        Feature Type: Line
 	Size: 156kb
 	Area: Dar es salaam, Tanzania
 
-Catchment Area
+2. Catchment
 	Feature Type: Point or Polygon.
 	Size: 3.3kb
 	Area: Dar es salaam, Tanzania
