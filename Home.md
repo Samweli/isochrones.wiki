@@ -17,7 +17,7 @@ The tool requires postgresql database to be installed with a postgis extension. 
 The plugin can be found in the Database menu, after installation.
 
 Starting it will give you the following interface.
-
+![](file:///home/samweli/Pictures/isochrones_plugin2.png)
 
 
 
