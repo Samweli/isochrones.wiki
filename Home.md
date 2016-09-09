@@ -1,13 +1,10 @@
 Welcome to the isochrones_plugin wiki!
 
-
-Problem:
+Problem we are trying to solve:
 No tool to create and illustrate times to reach or access to certain service areas.
-
-Why Should Care:
 This leads to massive long work to produce and show isomaps that can easily show accessibility of the provided service areas.
 
-What we have done:
+Development:
 We have developed an open source tool that can be used in a qgis application called isochrones, to help creating and show different equal drive times to specified service areas.
 
 Getting started:
@@ -15,22 +12,12 @@ The isochrones tool is an open source software developed to help creation of acc
 Here are example of maps produced from the plugin.
 
      
-
-
-
-
 How does Isochrones Work (Demo):
 
 The tool requires postgresql database to be installed with a postgis extension. Then user should load the network and catchment area data into the database. lt can now be used through Qgis as a plugin. You can download this plugin from the Qgis plugin repository.
 The plugin can be found in the Database menu, after installation.
 
 Starting it will give you the following interface.
-
-
-
-
-
-
 
 
 
