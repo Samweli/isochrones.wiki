@@ -36,10 +36,10 @@ Starting it will give you the following interface.
 
 ## Step by Step:
 
-For testing download here the catchment test data and network test data.
-Import the shapefiles in your postgres database, make note of the unique ids and geometry columns in both data. These important columns that will be needed when using the plugin, this include the unique identifier and geometric column for both tables
-Start the plugin in Qgis, fill in the required details. Click OK to start the analysis.
-There is an option for creating a default map for the results, if not checked the final result will be points each with drivetime.
+1. For testing download here the catchment test data and network test data.
+2. Import the shapefiles in your postgres database, make note of the unique ids and geometry columns in both data. These important columns that will be needed when using the plugin, this include the unique identifier and geometric column for both tables
+3. Start the plugin in Qgis, fill in the required details. Click OK to start the analysis.
+4. There is an option for creating a default map for the results, if not checked the final result will be points each with drivetime.
 
 If you check the "Create isochrones map style" this will generate tin and contour with a default style.  
 You can watch the demo video here
@@ -57,7 +57,7 @@ Catchment Area
 	Area: Dar es salaam, Tanzania
 
 ## Milestones:
-Make the tool multimodal, add public transport and bicycle modes.
+1. Make the tool multimodal, add public transport and bicycle modes.
 
 
 
