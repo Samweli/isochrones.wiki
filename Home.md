@@ -17,32 +17,22 @@ The tool requires postgresql database to be installed with a postgis extension. 
 The plugin can be found in the Database menu, after installation.
 
 Starting it will give you the following interface.
-![](file:///home/samweli/Pictures/isochrones_plugin2.png)
+![](http://todi-apps.herokuapp.com/data/isochrones_plugin2.png)
 
 
-
-Column
-Description
-Database
-The name of the database you have stored the data
-Host
-Host name where the database can be accessed.
-Port
-Computer port number where the database service is hosted.
-Username
-User name used to connect to the database, this should have root access  on the database.
-Password
-Password used to connect to the database
-Network table
-Table containing imported network data
-Id column
-Unique identifier in the table, should be integer
-Geometric column
-Column contain geometric values for the data table
-Catchment table
-Table containing imported service areas data
-Drivetime Interval
-Interval for the drivetime needed, now input is in minutes
+| Column   |     Description  |
+|----------|:-------------:|
+| Database |  The name of the database you have stored the data|
+| Host| Host name where the database can be accessed.   | 
+| Port | Computer port number where the database service is hosted. | 
+| Username|  User name used to connect to the database, this should have root access  on the database.|
+| Password| Password used to connect to the database   | 
+| Network table | Table containing imported network data |
+| Id column|  Unique identifier in the table, should be integer|
+| Geometric column| Column contain geometric values for the data table  | 
+| Catchment table | Table containing imported service areas data |
+| Drivetime Interval | Interval for the drivetime needed, now input is in minutes|
+    
 
 ## Step by Step:
 
@@ -68,7 +58,6 @@ Catchment Area
 
 ## Milestones:
 Make the tool multimodal, add public transport and bicycle modes.
-
 
 
 
