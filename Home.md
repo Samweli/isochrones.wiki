@@ -11,6 +11,10 @@ We have developed an open source tool that can be used in a qgis application cal
 The isochrones tool is an open source software developed to help creation of accessibility maps. It aims on producing maps and data, from dedicated routing algorithms. The tool can be used in Qgis as a plugin, currently the tool use the provided network and catchment areas data to create the  required accessibility maps. 
 Here are example of maps produced from the plugin.
 
+<img src="http://todi-apps.herokuapp.com/data/isochrones.png" alt="First Isochrones map" style="width:304px;height:228px;">
+
+<img src="http://todi-apps.herokuapp.com/data/isochrones_map_up.png" alt="Second Isochrones map " style="width:304px;height:228px;">
+
 ## How does Isochrones Work (Demo):
 
 The tool requires postgresql database to be installed with a postgis extension. Then user should load the network and catchment area data into the database. lt can now be used through Qgis as a plugin. You can download this plugin from the Qgis plugin repository.
